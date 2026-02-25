@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Special Surprise for My Sister 💖</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    margin-top: 120px;
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 22px;
+    background: white;
+    color: #ff4081;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff4081;
+    color: white;
+}
+
+#surprise {
+    display: none;
+    margin-top: 30px;
+    font-size: 45px;
+    color: purple;
+    animation: pop 1s ease;
+}
+
+#baby {
+    display: none;
+    font-size: 80px;
+    margin-top: 20px;
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes pop {
+    from {transform: scale(0);}
+    to {transform: scale(1);}
+}
+
+@keyframes bounce {
+    from {transform: translateY(0);}
+    to {transform: translateY(-15px);}
+}
+
+/* floating hearts */
+.heart {
+    position: absolute;
+    color: red;
+    font-size: 25px;
+    bottom: -50px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Congratulations To My Sister💕</h1>
+
+    <button onclick="showSurprise()">Click for your surprise</button>
+
+    <div id="surprise">
+       I am so happy to become a mother 👶💖
+    </div>
+
+    <div id="baby">
+        🍼👶🌸
+    </div>
+</div>
+
+<script>
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+    document.getElementById("baby").style.display = "block";
+}
+
+// floating hearts animation
+for (let i = 0; i < 25; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "%";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>

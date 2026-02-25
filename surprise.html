@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Surprise for My Love ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .container {
+            margin-top: 100px;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        h1 {
+            font-size: 50px;
+            color: white;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        p {
+            font-size: 24px;
+            color: white;
+        }
+
+        .heart {
+            position: absolute;
+            color: red;
+            font-size: 30px;
+            animation: float 5s infinite;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            background: white;
+            color: #ff4b5c;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ff4b5c;
+            color: white;
+        }
+
+        #hiddenMessage {
+            display: none;
+            margin-top: 20px;
+            font-size: 28px;
+            color: purple;
+            animation: fadeIn 2s;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        @keyframes heartbeat {
+            0% {transform: scale(1);}
+            50% {transform: scale(1.2);}
+            100% {transform: scale(1);}
+        }
+
+        @keyframes float {
+            0% {
+                bottom: -50px;
+                left: calc(100% * var(--i));
+                opacity: 1;
+            }
+            100% {
+                bottom: 100%;
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>❤️ My Dear Husband ❤️</h1>
+    <p>You are my happiness, my love, and my life 💕</p>
+
+    <button onclick="showMessage()">Click here for a surprise</button>
+
+    <div id="hiddenMessage">
+        I Love You Forever 💖<br>
+        Thank you for being in my life 🥰
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hiddenMessage").style.display = "block";
+}
+
+// Create floating hearts
+for (let i = 0; i < 20; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "%";
+    heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>

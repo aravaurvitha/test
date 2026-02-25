@@ -1,0 +1,38 @@
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+
+}
+#main{
+    height: 500px;
+    width: 500px;
+    background-color: peachpuff;
+    margin-top: 100px;
+}
+#child1{
+    height: 100px;
+    width: 500px;
+    background-color: white;
+    font-size: 30px;
+    font-style: oblique;
+    display: flex;
+    justify-content: center;
+}
+#child2{
+    font-size: 50px;
+    font-style: oblique;
+}
+#button{
+    height: 30px;
+    width: 300px;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    margin-left: 50px;
+    margin-top: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}

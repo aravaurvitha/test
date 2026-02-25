@@ -1,0 +1,41 @@
+.e{
+    height: 300px;
+    width: 300px;
+}
+#a{
+    background-color: red;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#b{
+    background-color: rgb(234, 238, 17);
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+#c{
+    background-color: rgb(65, 19, 233);
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#d{
+    background-color: green;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#z{
+    display: flex;
+    justify-content: space-around;
+    
+}

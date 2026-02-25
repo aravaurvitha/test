@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Special Surprise ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #89f7fe, #fbc2eb);
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    margin-top: 120px;
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 22px;
+    background: white;
+    color: #ff4081;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff4081;
+    color: white;
+}
+
+#message {
+    display: none;
+    font-size: 50px;
+    color: yellow;
+    margin-top: 30px;
+    animation: pop 1s ease;
+}
+
+#baby {
+    display: none;
+    font-size: 80px;
+    margin-top: 20px;
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes pop {
+    0% {transform: scale(0);}
+    100% {transform: scale(1);}
+}
+
+@keyframes bounce {
+    from {transform: translateY(0);}
+    to {transform: translateY(-20px);}
+}
+
+/* floating hearts */
+.heart {
+    position: absolute;
+    color: red;
+    font-size: 25px;
+    bottom: -50px;
+    animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>I have something very special to tell you ❤️</h1>
+
+    <button onclick="reveal()">Click to open your surprise</button>
+
+    <div id="message">You're going to be a father! 👶</div>
+    <div id="baby">🍼👶💙</div>
+</div>
+
+<script>
+function reveal() {
+    document.getElementById("message").style.display = "block";
+    document.getElementById("baby").style.display = "block";
+}
+
+// create floating hearts
+for (let i = 0; i < 25; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "%";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
